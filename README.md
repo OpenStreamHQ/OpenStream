@@ -1,4 +1,8 @@
 # OpenStream
+> [!IMPORTANT]
+> OpenStream is a decentralized live-streaming platform, not a tool for piracy or unauthorized content distribution.
+>
+> It is designed for live-stream distribution and peer-to-peer sharing. We do not support DRM circumvention, extracting protected streams or keys, stream ripping, or converting protected streams into downloadable media files.
 
 ## The Vision
 We are building a modern, completely free-to-try, open-source alternative to legacy P2P streaming tools like *Acestream*, *SopCast*, and *Soda Player*. 
